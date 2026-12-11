@@ -326,6 +326,8 @@ html.listo #cargador{ pointer-events:none; }
 .meta dt{ color:var(--glow); min-width:5.4em; }
 .meta dd{ color:var(--crema); }
 .paso .btn{ margin-top:6px; }
+.paso__info .btn + .enlace{ font-size:.92rem; line-height:1.2; }
+@media (max-width:899px) and (max-height:760px){ html.pin-on .paso__info{ gap:8px; } }
 
 @media (prefers-reduced-motion:no-preference){
   html.pin-on .biblio{ height:340vh; height:340svh; }
