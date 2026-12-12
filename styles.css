@@ -146,6 +146,7 @@ html.listo #cargador{ pointer-events:none; }
   .nav__cta{ padding:11px 22px!important; border-radius:99px; background:var(--rojo); color:#fff; font-weight:600!important; transition:background .3s; }
   .nav__cta:hover{ background:var(--rojo-vivo); }
 }
+@media (min-width:900px) and (max-width:1000px){ .nav{ gap:20px; } }
 
 /* ---------- revelado ---------- */
 .js [data-reveal]{ opacity:0; transform:translateY(36px); transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s); animation:rv-resp 0s 7s forwards; }
@@ -362,6 +363,28 @@ html.listo #cargador{ pointer-events:none; }
   html.pin-on .paso .meta div:nth-child(n+2){ display:flex; }
   html.pin-on .riel{ right:46px; }
   html.pin-on .cat{ left:max(var(--pad),calc((100vw - 1440px)/2 + var(--pad))); }
+}
+
+/* =====================================================================
+   ENLACES DE LA EDITORIAL
+   ===================================================================== */
+.editorial{ background:var(--papel); padding:clamp(64px,9vw,120px) 0; }
+.editorial__grid{ display:grid; gap:32px; align-items:center; }
+.editorial .h2{ font-size:clamp(2.2rem,6vw,4.4rem); }
+.editorial__lead{ margin-top:20px; max-width:34rem; color:var(--texto-2); }
+.editorial__enlaces{ display:grid; gap:16px; }
+.enl{ display:flex; align-items:center; justify-content:space-between; gap:20px; padding:clamp(22px,3.4vw,38px); border-radius:24px; background:var(--tinta); color:var(--crema); text-decoration:none; box-shadow:0 24px 50px -28px rgba(20,17,15,.7); transition:transform .5s var(--ease),background .3s; }
+.enl:hover{ transform:translateY(-4px); background:var(--tinta-2); }
+.enl__txt{ display:grid; gap:8px; min-width:0; }
+.enl__txt b{ color:var(--ambar); }
+.enl__txt strong{ font:600 clamp(1.4rem,3vw,2.1rem)/1.1 var(--f-disp); letter-spacing:-.015em; }
+.enl__txt small{ color:var(--crema-2); font-size:.95rem; overflow-wrap:anywhere; }
+.enl__fl{ flex:none; display:grid; place-items:center; width:56px; height:56px; border-radius:50%; background:var(--rojo); color:#fff; font-size:1.5rem; line-height:1; transition:background .3s,transform .5s var(--ease); }
+.enl:hover .enl__fl{ background:var(--rojo-vivo); transform:translate(3px,-3px); }
+@media (min-width:900px){
+  .editorial__grid{ grid-template-columns:repeat(12,1fr); column-gap:24px; }
+  .editorial__txt{ grid-column:1 / 7; }
+  .editorial__enlaces{ grid-column:8 / 13; }
 }
 
 /* =====================================================================
